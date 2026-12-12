@@ -45,7 +45,7 @@
 | 指标 | 含义 |
 |---|---|
 | TotalReward | 一轮 200 步的奖励之和，最高为 100 |
-| Mean TotalReward | 各轮 TotalReward 的算术平均值，越高越好 |
+| Mean TotalReward | 各轮 TotalReward 的算术平均值 |
 
 ### 3.2 评分方式
 
